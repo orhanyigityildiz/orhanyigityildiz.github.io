@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rota — Gizlilik Politikası &amp; Hesap Silme / Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0c1826;
+      --surface: #132235;
+      --surface-alt: #182b42;
+      --gold: #d8b56b;
+      --text: #eef3f9;
+      --muted: #a8b7c9;
+      --border: rgba(216, 181, 107, 0.24);
+      --danger: #e56b6f;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top center, #162942 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 64px;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1.5px solid var(--gold);
+      background: #0c1826;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 20px;
+      letter-spacing: 0.5px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      letter-spacing: -0.02em;
+    }
+    .subtitle {
+      margin: 2px 0 0;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+    .lang-btn {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .lang-btn.active {
+      background: var(--gold);
+      color: #0c1826;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin-bottom: 16px;
+    }
+    .card.deletion {
+      border-color: rgba(229, 107, 111, 0.45);
+      background: linear-gradient(180deg, rgba(229, 107, 111, 0.08), var(--surface));
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.12rem;
+      color: var(--gold);
+    }
+    .card.deletion h2 {
+      color: #f39396;
+    }
+    p { margin: 0 0 10px; color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 6px 0 0;
+      padding-left: 20px;
+      color: var(--text);
+    }
+    li { margin-bottom: 6px; }
+    a { color: var(--gold); }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      color: var(--gold);
+      margin-right: 6px;
+      margin-bottom: 6px;
+    }
+    footer {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo-badge" aria-hidden="true">✦</div>
+        <div>
+          <h1>Rota</h1>
+          <p class="subtitle">com.oyapps.rota</p>
+        </div>
+      </div>
+      <div class="lang-toggle" role="tablist" aria-label="Language">
+        <button id="btn-tr" class="lang-btn active" onclick="setLang('tr')">Türkçe</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- TURKISH -->
+    <main id="content-tr">
+      <div class="meta">
+        <span class="pill">Gizlilik Politikası</span>
+        <span class="pill">Son Güncelleme: 2026</span>
+      </div>
+
+      <section class="card">
+        <h2>1. Genel Bakış</h2>
+        <p>
+          Bu Gizlilik Politikası, <strong>Rota</strong> (<code>com.oyapps.rota</code>) Android uygulamasının hangi verileri
+          topladığını, nasıl kullandığını ve haklarınızı açıklar. Uygulama hem <strong>Misafir Modu</strong>'nda
+          (hesap oluşturmadan) hem de <strong>Google ile Giriş</strong> yaparak kullanılabilir.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Toplanan Veriler ve Kullanım Amaçları</h2>
+        <ul>
+          <li>
+            <strong>Misafir Modu (Yerel Veri):</strong> Giriş yapmadan oynadığınızda bulmaca ilerlemeniz, tema, ses ve
+            dil tercihleriniz yalnızca cihazınızda yerel olarak saklanır.
+          </li>
+          <li>
+            <strong>Google ile Giriş (Firebase Authentication):</strong> Canlı liderlik tablosu, bulut senkronizasyonu
+            veya uygulama içi satın alma için Google ile giriş yaptığınızda adınız (görünen ad), e-posta adresiniz ve
+            benzersiz kullanıcı kimliğiniz (UID) kimlik doğrulama amacıyla işlenir.
+          </li>
+          <li>
+            <strong>Oyun Verileri ve Liderlik Tablosu (Cloud Firestore):</strong> Giriş yapmış kullanıcıların günlük
+            çözüm geçmişi, puanları, serileri ve görünen adları bulut kaydı ve genel liderlik tablosu için güvenli
+            şekilde saklanır.
+          </li>
+          <li>
+            <strong>Reklamlar (Google AdMob):</strong> Ücretsiz sürümde banner ve isteğe bağlı ödüllü ipucu reklamları
+            göstermek için Google AdMob kullanılır. AdMob; Reklam Kimliği (Advertising ID), cihaz bilgileri, yaklaşık
+            konum (IP tabanlı) ve reklam etkileşim verilerini işleyebilir. Başlangıç Paketi (VIP) sahiplerine reklam
+            gösterilmez. Ayrıntılar için
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> ve
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Reklam Teknolojileri</a>
+            sayfalarını inceleyebilirsiniz.
+          </li>
+          <li>
+            <strong>Uygulama İçi Satın Alma (Google Play Faturalandırma):</strong> Başlangıç Paketi
+            (<code>rota_starter_pack</code>) ödemeleri tamamen Google Play tarafından işlenir. Kredi kartı veya ödeme
+            bilgilerinize Rota tarafından erişilmez; yalnızca satın alma durumu doğrulanır.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Veri Güvenliği ve Paylaşım</h2>
+        <p>
+          Tüm bulut iletişimleri aktarım sırasında şifrelenir (HTTPS/TLS). Kullanıcı verileri üçüncü taraflara
+          satılmaz; yalnızca yukarıda belirtilen Google Firebase, Google AdMob ve Google Play hizmetlerinin çalışması
+          için gerekli ölçüde işlenir.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Çocukların Gizliliği</h2>
+        <p>
+          Rota, 13 yaşın altındaki çocuklara yönelik değildir ve 13 yaşından küçük bireylerden bilerek kişisel veri
+          toplamaz. Yanlışlıkla veri toplandığını düşünüyorsanız lütfen bizimle iletişime geçin; ilgili veriler derhal
+          silinecektir.
+        </p>
+      </section>
+
+      <section id="hesap-silme" class="card deletion">
+        <h2>5. Hesap ve Veri Silme (Account Deletion)</h2>
+        <p>Rota hesabınızı ve ilişkili tüm bulut verilerinizi (profil, günlük geçmiş, skorlar ve liderlik tablosu kayıtları) iki şekilde kalıcı olarak silebilirsiniz:</p>
+        <ul>
+          <li>
+            <strong>Uygulama İçinden Anında Silme:</strong> Rota uygulamasını açın → <strong>Profil</strong> sekmesine
+            gidin → sağ üstten <strong>Ayarlar</strong>'ı açın → <strong>Hesabı ve Verileri Sil</strong> seçeneğine
+            dokunup onaylayın.
+          </li>
+          <li>
+            <strong>E-posta / Web Üzerinden Talep:</strong> Uygulamaya erişiminiz yoksa hesabınızla ilişkili e-posta
+            adresinden
+            <a href="mailto:oyigityildiz@gmail.com?subject=Rota%20Hesap%20Silme%20Talebi">oyigityildiz@gmail.com</a>
+            adresine <em>"Rota Hesap Silme Talebi"</em> konu başlığıyla e-posta gönderin. Hesabınız ve tüm Firestore
+            kayıtlarınız en geç <strong>7 gün</strong> içinde kalıcı olarak silinir.
+          </li>
+        </ul>
+        <p>
+          <em>Not:</em> Google Play üzerinden yapılan satın alma fatura kayıtları yasal yükümlülükler gereği Google Play
+          tarafında saklanır; Rota sunucularında saklanmaz.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. İletişim</h2>
+        <p>
+          Gizlilik politikamızla ilgili her türlü soru veya talebiniz için bize ulaşabilirsiniz:<br />
+          <strong>E-posta:</strong> <a href="mailto:oyigityildiz@gmail.com">oyigityildiz@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="content-en" class="hidden">
+      <div class="meta">
+        <span class="pill">Privacy Policy</span>
+        <span class="pill">Last Updated: 2026</span>
+      </div>
+
+      <section class="card">
+        <h2>1. Overview</h2>
+        <p>
+          This Privacy Policy explains how <strong>Rota</strong> (<code>com.oyapps.rota</code>) collects, uses, and
+          protects your information. Rota can be played in <strong>Guest Mode</strong> (without an account) or with
+          <strong>Google Sign-In</strong>.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. Data We Collect &amp; How It Is Used</h2>
+        <ul>
+          <li>
+            <strong>Guest Mode (Local Data):</strong> When playing without signing in, your puzzle progress, theme,
+            sound, and language settings are stored strictly on your device.
+          </li>
+          <li>
+            <strong>Google Sign-In (Firebase Authentication):</strong> When you sign in with Google to access the live
+            leaderboard, cloud sync, or in-app purchases, your display name, email address, and unique user ID (UID) are
+            used to authenticate your account.
+          </li>
+          <li>
+            <strong>Gameplay &amp; Leaderboard Data (Cloud Firestore):</strong> For signed-in players, daily completion
+            history, scores, streaks, and display name are stored in Cloud Firestore to sync progress and power the
+            public leaderboard.
+          </li>
+          <li>
+            <strong>Advertising (Google AdMob):</strong> The free version uses Google AdMob for banner ads and optional
+            rewarded hint ads. AdMob may process Advertising ID, device diagnostics, approximate location (via IP), and
+            ad interaction events. Starter Pack (VIP) owners do not see ads. See
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> and
+            <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google Advertising Technologies</a>.
+          </li>
+          <li>
+            <strong>In-App Purchases (Google Play Billing):</strong> Purchases of the Starter Pack
+            (<code>rota_starter_pack</code>) are processed exclusively by Google Play. Rota never accesses or stores
+            your payment card details; only entitlement status is verified.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Security &amp; Data Sharing</h2>
+        <p>
+          All cloud data is encrypted in transit using HTTPS/TLS. We do not sell personal data. Data is processed only
+          by the Google services required to run the app (Firebase, AdMob, and Google Play).
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Children's Privacy</h2>
+        <p>
+          Rota is intended for users aged 13 and older and does not knowingly collect personal information from children
+          under 13. If you believe a child under 13 has provided personal data, please contact us and we will promptly
+          delete it.
+        </p>
+      </section>
+
+      <section id="account-deletion" class="card deletion">
+        <h2>5. Account &amp; Data Deletion</h2>
+        <p>You can permanently delete your Rota account and all associated cloud data (profile, daily history, scores, and leaderboard entries) at any time:</p>
+        <ul>
+          <li>
+            <strong>In-App Deletion (Immediate):</strong> Open Rota → go to the <strong>Profile</strong> tab → tap
+            <strong>Settings</strong> → select <strong>Delete Account &amp; Data</strong> and confirm.
+          </li>
+          <li>
+            <strong>Web / Email Request:</strong> Send an email from your Google account email address to
+            <a href="mailto:oyigityildiz@gmail.com?subject=Rota%20Account%20Deletion%20Request">oyigityildiz@gmail.com</a>
+            with the subject <em>"Rota Account Deletion Request"</em>. Your account and all Firestore records will be
+            permanently deleted within <strong>7 days</strong>.
+          </li>
+        </ul>
+        <p>
+          <em>Note:</em> Purchase receipts remain managed by Google Play under applicable tax and legal obligations and
+          are not stored on Rota servers.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Contact</h2>
+        <p>
+          If you have any questions or privacy requests, please contact:<br />
+          <strong>Email:</strong> <a href="mailto:oyigityildiz@gmail.com">oyigityildiz@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Rota &bull; oyigityildiz@gmail.com
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-tr').classList.toggle('hidden', lang !== 'tr');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+    if (window.location.hash === '#account-deletion') {
+      setLang('en');
+    }
+  </script>
+</body>
+</html>
