@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notto — Privacy Policy</title>
+  <meta name="theme-color" content="#000000" />
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0a0a0a;
+      --text: #ffffff;
+      --muted: #8a8a8a;
+      --border: #262626;
+      --border-active: #525252;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      padding: 32px 20px 64px;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .updated {
+      font-size: 0.875rem;
+      color: var(--muted);
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .lang-btn {
+      background: var(--bg);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 14px;
+      min-height: 40px;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      cursor: pointer;
+      transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      border-color: var(--border-active);
+      color: var(--text);
+    }
+
+    .lang-btn.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+
+    .lang-content {
+      display: none;
+    }
+
+    .lang-content.active {
+      display: block;
+    }
+
+    .intro {
+      color: var(--muted);
+      margin-bottom: 28px;
+      font-size: 0.96rem;
+    }
+
+    section {
+      margin-bottom: 28px;
+      padding: 20px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background-color: var(--surface);
+    }
+
+    h2 {
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      margin-bottom: 12px;
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    strong {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    a {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      text-decoration-color: var(--border-active);
+    }
+
+    a:hover {
+      text-decoration-color: var(--text);
+    }
+
+    footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 520px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      section {
+        padding: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1 id="page-title">Notto — Privacy Policy</h1>
+        <p class="updated" id="page-updated">Last Updated: December 6, 2026</p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+        <button type="button" class="lang-btn" id="btn-tr" onclick="setLang('tr')">TR</button>
+      </div>
+    </header>
+
+    <!-- ENGLISH -->
+    <article id="content-en" class="lang-content active" lang="en">
+      <p class="intro">
+        This Privacy Policy explains how Notto collects, uses, stores, and protects your personal information when you use our mobile application. By using Notto, you agree to the practices described in this policy.
+      </p>
+
+      <section>
+        <h2>1. Information We Collect and How We Use It</h2>
+        <p>To provide core functionality and improve user experience, Notto processes the following categories of data:</p>
+        <ul>
+          <li><strong>Account Information (Google Sign-In):</strong> To enable cloud synchronization and account management, we collect your name, email address, and unique user identifier (UID) associated with your Google account via Firebase Authentication.</li>
+          <li><strong>User-Generated Content:</strong> Notes, tasks, research items, tags, scheduled task reminder timestamps, and earned bonus note credits are securely stored in Google Cloud Firestore so they can be backed up and synced across your devices. Only you can access your data.</li>
+          <li><strong>Audio Data (Microphone):</strong> When you use the voice-to-text capture feature, your speech is processed in real time using Android's built-in speech recognition service. Voice recordings are never stored on our servers.</li>
+          <li><strong>Notifications &amp; Calendar Shortcut:</strong> If you grant notification permission, Notto uses local device notifications solely to deliver your scheduled task reminders and pin selected notes to your notification bar. The optional "Add to Calendar" action opens your device's calendar app with your task pre-filled; Notto does not read or access your calendar data.</li>
+          <li><strong>Device and Advertising Identifiers:</strong> To display banner ads in the free tier and provide rewarded ads for extra note slots, Google AdMob may process your device's Advertising ID and basic interaction data. Where required by law (such as the EEA and UK), you can manage or withdraw your ad consent choices anytime from <strong>Profile &gt; Ad Privacy Preferences</strong>.</li>
+          <li><strong>Purchase Information:</strong> When you upgrade to "Notto Pro," transactions are processed directly through Google Play Billing. We do not see or store your credit card or banking details; we only verify your purchase entitlement.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Third-Party Service Providers</h2>
+        <p>Notto relies on the following trusted third-party services for infrastructure, monetization, and functionality:</p>
+        <ul>
+          <li><strong>Google Firebase / Cloud Firestore</strong> (Authentication and cloud data synchronization) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+          <li><strong>Google AdMob</strong> (In-app advertising and consent management) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+          <li><strong>Google Play Services / Billing</strong> (In-app purchases) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Privacy Policy</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Data Security and Retention</h2>
+        <p>
+          Your data is encrypted in transit using industry-standard HTTPS/TLS protocols and stored on secure Google Cloud servers protected against unauthorized access. We keep your cloud data only as long as your account remains active, and we never sell, rent, or trade your personal data to third parties.
+        </p>
+      </section>
+
+      <section id="account-deletion">
+        <h2>4. Account &amp; Data Deletion and User Rights</h2>
+        <p>
+          You have the right to permanently delete your account and all cloud-synced data at any time directly inside Notto via <strong>Profile &gt; Delete Account &amp; Data</strong>. Alternatively, if you have uninstalled Notto, you may request complete account and data deletion by sending an email to <a href="mailto:yigityildiz@email.com?subject=Account%20and%20Data%20Deletion%20Request">yigityildiz@email.com</a> with the subject line <strong>"Account and Data Deletion Request"</strong>. Email requests are processed within 7 business days.
+        </p>
+        <ul>
+          <li><strong>Data deleted:</strong> Your Firebase account record, all cloud notes, tasks, reminder timestamps, and bonus note slots are permanently deleted and cannot be recovered.</li>
+          <li><strong>Data retained:</strong> Notto retains no personal data after deletion. Transaction receipts for Google Play purchases remain managed solely by Google Play in accordance with legal and tax obligations.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Notto is not intended for children under the age of 13, and we do not knowingly collect personal information from children under 13.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. Contact Us</h2>
+        <p>If you have any questions or requests regarding this Privacy Policy or your personal data, please contact us:</p>
+        <ul>
+          <li><strong>Email:</strong> <a href="mailto:yigityildiz@email.com">yigityildiz@email.com</a></li>
+          <li><strong>Developer:</strong> Orhan Yiğit Yıldız</li>
+        </ul>
+      </section>
+    </article>
+
+    <!-- TURKISH -->
+    <article id="content-tr" class="lang-content" lang="tr">
+      <p class="intro">
+        Bu Gizlilik Politikası, Notto mobil uygulamasını kullandığınızda kişisel verilerinizin nasıl toplandığını, kullanıldığını, saklandığını ve korunduğunu açıklar. Notto'yu kullanarak bu politikada belirtilen uygulamaları kabul etmiş sayılırsınız.
+      </p>
+
+      <section>
+        <h2>1. Topladığımız Bilgiler ve Kullanım Amaçları</h2>
+        <p>Temel işlevleri sunmak ve kullanıcı deneyimini iyileştirmek amacıyla Notto aşağıdaki veri kategorilerini işler:</p>
+        <ul>
+          <li><strong>Hesap Bilgileri (Google ile Giriş):</strong> Bulut senkronizasyonu ve hesap yönetimi için Google hesabınıza bağlı adınız, e-posta adresiniz ve benzersiz kullanıcı kimliğiniz (UID) Firebase Authentication aracılığıyla işlenir.</li>
+          <li><strong>Kullanıcı Tarafından Oluşturulan İçerikler:</strong> Uygulama içinde oluşturduğunuz notlar, görevler, araştırma kayıtları, etiketler, görev hatırlatıcı zamanları ve reklamla kazandığınız ekstra not hakları cihazlarınız arasında yedeklenmesi ve senkronize edilmesi için Google Cloud Firestore üzerinde güvenle saklanır. Verilerinize yalnızca siz erişebilirsiniz.</li>
+          <li><strong>Ses Verileri (Mikrofon):</strong> Sesli not özelliğini kullandığınızda konuşmanız Android'in yerleşik konuşma tanıma servisi ile anlık olarak metne dönüştürülür. Ses kayıtları hiçbir zaman sunucularımızda saklanmaz.</li>
+          <li><strong>Bildirimler ve Takvim Kısayolu:</strong> Bildirim izni verdiğinizde Notto, yalnızca zamanladığınız görev hatırlatıcılarını göstermek ve seçtiğiniz notları bildirim çubuğuna sabitlemek için cihaz içi yerel bildirimleri kullanır. İsteğe bağlı "Takvime Ekle" seçeneği yalnızca cihazınızdaki takvim uygulamasını açar; Notto takvim verilerinizi okumaz veya bunlara erişmez.</li>
+          <li><strong>Cihaz ve Reklam Kimlikleri:</strong> Ücretsiz kullanımda banner reklamlar göstermek ve ekstra not hakkı kazandıran ödüllü reklamlar sunmak için Google AdMob cihazınızın Reklam Kimliğini ve temel etkileşim verilerini işleyebilir. Yasal olarak gerekli bölgelerde (ör. Avrupa Ekonomik Alanı ve Birleşik Krallık) reklam gizlilik tercihlerinizi istediğiniz zaman <strong>Profil &gt; Reklam Gizlilik Tercihleri</strong> üzerinden güncelleyebilirsiniz.</li>
+          <li><strong>Satın Alma Bilgileri:</strong> "Notto Pro" yükseltmesi yaptığınızda ödeme işlemleri doğrudan Google Play Faturalandırma üzerinden gerçekleştirilir. Kredi kartı veya banka bilgilerinizi görmez ve saklamayız; yalnızca satın alma hakkınızı doğrularız.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>2. Üçüncü Taraf Hizmet Sağlayıcıları</h2>
+        <p>Notto; altyapı, reklam ve satın alma işlevleri için aşağıdaki güvenilir üçüncü taraf hizmetlerini kullanır:</p>
+        <ul>
+          <li><strong>Google Firebase / Cloud Firestore</strong> (Kimlik doğrulama ve bulut veri senkronizasyonu) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Gizlilik Politikası</a></li>
+          <li><strong>Google AdMob</strong> (Uygulama içi reklamcılık ve gizlilik onayı) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Gizlilik Politikası</a></li>
+          <li><strong>Google Play Hizmetleri / Faturalandırma</strong> (Uygulama içi satın alımlar) — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Gizlilik Politikası</a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>3. Veri Güvenliği ve Saklama Süresi</h2>
+        <p>
+          Verileriniz aktarım sırasında endüstri standardı HTTPS/TLS protokolleriyle şifrelenir ve yetkisiz erişime karşı korunan güvenli Google Cloud sunucularında saklanır. Bulut verileriniz yalnızca hesabınız aktif olduğu sürece saklanır; kişisel verileriniz hiçbir zaman üçüncü taraflara satılmaz, kiralanmaz veya paylaşılmaz.
+        </p>
+      </section>
+
+      <section id="hesap-silme">
+        <h2>4. Hesap ve Veri Silme ile Kullanıcı Hakları</h2>
+        <p>
+          Hesabınızı ve bulutta senkronize edilen tüm verilerinizi istediğiniz zaman uygulama içinden <strong>Profil &gt; Hesabı ve Verileri Sil</strong> adımlarını izleyerek kalıcı olarak silebilirsiniz. Notto'yu cihazınızdan kaldırdıysanız <a href="mailto:yigityildiz@email.com?subject=Hesap%20ve%20Veri%20Silme%20Talebi">yigityildiz@email.com</a> adresine <strong>"Hesap ve Veri Silme Talebi"</strong> başlığıyla e-posta göndererek de kalıcı silme talebinde bulunabilirsiniz. E-posta talepleri en geç 7 iş günü içinde işleme alınır.
+        </p>
+        <ul>
+          <li><strong>Silinen veriler:</strong> Firebase hesap kaydınız, tüm bulut notlarınız, görevleriniz, hatırlatıcı zamanlarınız ve ekstra not haklarınız geri döndürülemez biçimde silinir.</li>
+          <li><strong>Saklanan veriler:</strong> Silme işlemi sonrasında Notto hiçbir kişisel verinizi saklamaz. Google Play satın alma makbuzları yalnızca yasal ve vergisel yükümlülükler kapsamında Google Play tarafından tutulur.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>5. Çocukların Gizliliği</h2>
+        <p>
+          Notto, 13 yaşından küçük çocuklar için tasarlanmamıştır ve 13 yaş altındaki çocuklardan bilerek kişisel veri toplamayız.
+        </p>
+      </section>
+
+      <section>
+        <h2>6. İletişim</h2>
+        <p>Bu Gizlilik Politikası veya kişisel verilerinizle ilgili her türlü soru ve talebiniz için bizimle iletişime geçebilirsiniz:</p>
+        <ul>
+          <li><strong>E-posta:</strong> <a href="mailto:yigityildiz@email.com">yigityildiz@email.com</a></li>
+          <li><strong>Geliştirici:</strong> Orhan Yiğit Yıldız</li>
+        </ul>
+      </section>
+    </article>
+
+    <footer>
+      &copy; 2026 Notto &middot; Orhan Yiğit Yıldız
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isTr = lang === "tr";
+      document.documentElement.lang = isTr ? "tr" : "en";
+      document.title = isTr ? "Notto — Gizlilik Politikası" : "Notto — Privacy Policy";
+      document.getElementById("page-title").textContent = isTr
+        ? "Notto — Gizlilik Politikası"
+        : "Notto — Privacy Policy";
+      document.getElementById("page-updated").textContent = isTr
+        ? "Son Güncelleme: 6 Aralık 2026"
+        : "Last Updated: December 6, 2026";
+
+      document.getElementById("content-en").classList.toggle("active", !isTr);
+      document.getElementById("content-tr").classList.toggle("active", isTr);
+      document.getElementById("btn-en").classList.toggle("active", !isTr);
+      document.getElementById("btn-tr").classList.toggle("active", isTr);
+    }
+
+    (function initLang() {
+      const navLang = (navigator.language || "en").toLowerCase();
+      setLang(navLang.startsWith("tr") ? "tr" : "en");
+    })();
+  </script>
+</body>
+</html>
